@@ -7,9 +7,12 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width, initial-scale=1, viewport-fit=cover"
-  /><meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><title>AquaVerse · Modrá laguna</title>
-  <script type="module" crossorigin src="./assets/index-BZb-cYLP.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BVfjWq81.css">
+  /><meta name="apple-mobile-web-app-capable" content="yes" /><meta
+    name="mobile-web-app-capable"
+    content="yes"
+  /><title>AquaVerse · Modrá laguna</title>
+  <script type="module" crossorigin src="./assets/index-B2ycoewx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CUt0iOO9.css">
 
   <body>
     <main id="rotate" hidden>
@@ -37,6 +40,14 @@
       <p>Hra se spustí automaticky.</p>
       <small>Pokud se obraz neotočí, vypni zámek otáčení obrazovky.</small>
     </main>
+    <div id="waiting" data-testid="cloud-wait" role="status" hidden>
+      <strong>Načítám tvoje akvárium…</strong>
+      <p>
+        Cloud zatím neodpovídá. Tvoje ryby jsou v něm v bezpečí, zkontroluj jen
+        připojení k internetu. Zkouším to pořád znovu.
+      </p>
+      <button type="button" data-testid="cloud-retry">Zkusit hned</button>
+    </div>
     <div id="error" hidden>
       Hru se nepodařilo načíst. Zkontroluj připojení a podporu WebGL 2 v
       prohlížeči. <a href="./">Zkusit znovu</a>
